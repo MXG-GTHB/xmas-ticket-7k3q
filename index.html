@@ -14,7 +14,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Sacramento&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600&text=%E7%82%8E%E6%8B%9B%E5%BE%85%E5%88%B8%E3%81%8A%E5%AE%A2%E6%A7%98%E5%A4%95%E9%A3%9F%E4%BC%9A%E5%A0%B4%E6%9C%89%E5%8A%B9%E5%BC%95%E6%8F%9B%E6%B8%88%E5%86%AC&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -63,10 +63,9 @@ a{color:inherit}
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .7 0 0 0 0 .62 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .stub>*{position:relative;z-index:1}
 .lockup{display:flex;flex-direction:column;align-items:center;padding:4px 0 18px;border-bottom:1px solid rgba(244,236,223,.12)}
-.wordmark{width:92%;height:auto;display:block;overflow:visible}
-.wordmark text{font-family:"Sacramento",cursive;font-size:62px;fill:var(--orange)}
+.wordmark{width:90%;height:auto;display:block;margin-top:6px}
 .lockup .mark{width:62px;height:62px;margin-top:2px}
-.place{font-family:var(--mono);font-size:10px;letter-spacing:.34em;color:var(--orange);margin-top:14px}
+.place{width:62%;height:auto;display:block;margin-top:16px}
 /* paper texture */
 .main::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;opacity:.5;mix-blend-mode:multiply;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .3 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
@@ -84,8 +83,8 @@ a{color:inherit}
 .dateline{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:30px;line-height:1;letter-spacing:.02em}
 .dateline i{flex:1;height:1px;background:var(--ink);opacity:.7}
 .year{text-align:right;font-size:9.5px;letter-spacing:.3em;color:var(--muted);margin-top:6px}
-.greet{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--muted);margin-top:18px;line-height:1}
-h1{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(58px,19vw,76px);line-height:.92;letter-spacing:-.025em;margin:6px 0 0 -3px}
+.greet{font-family:var(--serif);font-style:italic;font-size:clamp(40px,12.4vw,49px);color:var(--ink);margin:20px 0 0 -2px;line-height:.95;letter-spacing:-.02em;white-space:nowrap}
+h1{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(28px,9vw,34px);line-height:1;letter-spacing:-.01em;margin:8px 0 0;color:var(--orange)}
 h1 .dot{color:var(--orange)}
 .sub{font-size:11px;line-height:1.6;color:#4b4138;margin-top:14px;letter-spacing:.01em}
 .sub b{font-weight:500;color:var(--ink)}
@@ -116,7 +115,7 @@ h1 .dot{color:var(--orange)}
 .pull i{display:inline-block;animation:nudge 1.6s ease-in-out infinite;font-style:normal}
 
 /* torn state */
-.stamp{position:absolute;left:66%;top:45.5%;transform:translate(-50%,-50%) rotate(-14deg) scale(1.8);opacity:0;z-index:5;pointer-events:none;
+.stamp{position:absolute;left:64%;top:51%;transform:translate(-50%,-50%) rotate(-14deg) scale(1.8);opacity:0;z-index:5;pointer-events:none;
   color:var(--orange);border:3px solid currentColor;border-radius:10px;padding:10px 16px 8px;text-align:center;mix-blend-mode:multiply;filter:url(#ink)}
 .stamp b{display:block;font-family:var(--mono);font-weight:500;font-size:20px;letter-spacing:.24em}
 .stamp span{display:block;font-family:var(--jp);font-size:13px;letter-spacing:.5em;margin-top:2px}
@@ -189,7 +188,7 @@ h1 .dot{color:var(--orange)}
         <div class="year">WINTER 2027</div>
 
         <p class="greet">Merry Christmas,</p>
-        <h1>Boobsine<span class="dot">.</span></h1>
+        <h1>Boobsine</h1>
         <p class="sub">Dinner for two at <b>Cucina Itameshi</b>,<br>Italian craft with a Japanese soul.</p>
 
         <div class="grid">
@@ -205,12 +204,9 @@ h1 .dot{color:var(--orange)}
 
     <section class="stub" id="stub" aria-label="Ticket stub">
       <div class="lockup" aria-label="Cucina Itameshi, Celerina – St. Moritz">
-        <svg class="wordmark" viewBox="0 0 330 92" aria-hidden="true">
-          <path id="arc" d="M12,74 C80,66 120,40 190,38 S290,46 322,30" fill="none"/>
-          <text><textPath href="#arc" startOffset="50%" text-anchor="middle">cucina itameshi</textPath></text>
-        </svg>
+        <img class="wordmark" src="wordmark.png" alt="">
         <img class="mark" src="logo.svg" alt="">
-        <div class="place">CELERINA — ST. MORITZ</div>
+        <img class="place" src="place.png" alt="">
       </div>
       <div class="stubrow">
         <div>
