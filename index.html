@@ -7,7 +7,10 @@
 <meta name="description" content="A ticket for two. Open me.">
 <meta property="og:title" content="Merry Christmas, Boobsine ✦">
 <meta property="og:description" content="A ticket for two. Open me.">
-<meta property="og:image" content="https://mxg-gthb.github.io/xmas-ticket-7k3q/og.jpg">
+<meta property="og:image" content="https://mxg-gthb.github.io/xmas-ticket-7k3q/og.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://mxg-gthb.github.io/xmas-ticket-7k3q/">
 <meta property="og:type" content="website">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#14100d">
@@ -53,7 +56,7 @@ a{color:inherit}
 .main{border-radius:22px 22px 4px 4px;padding:10px 10px 22px;
   -webkit-mask:radial-gradient(circle at 0 100%,#0000 12px,#000 12.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 100%,#0000 12px,#000 12.5px) right/51% 100% no-repeat;
           mask:radial-gradient(circle at 0 100%,#0000 12px,#000 12.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 100%,#0000 12px,#000 12.5px) right/51% 100% no-repeat}
-.stub{border-radius:4px 4px 22px 22px;padding:20px 22px 20px;touch-action:none;user-select:none;-webkit-user-select:none;
+.stub{border-radius:4px 4px 22px 22px;padding:38px 22px 22px;touch-action:none;user-select:none;-webkit-user-select:none;
   -webkit-mask:radial-gradient(circle at 0 0,#0000 12px,#000 12.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 0,#0000 12px,#000 12.5px) right/51% 100% no-repeat;
           mask:radial-gradient(circle at 0 0,#0000 12px,#000 12.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 0,#0000 12px,#000 12.5px) right/51% 100% no-repeat;
   will-change:transform}
@@ -105,12 +108,16 @@ h1 .dot{color:var(--orange)}
 .bar{display:flex;flex-direction:column;align-items:flex-end}
 .bar svg{width:92px;height:34px;display:block}
 .bar small{font-size:8px;letter-spacing:.18em;color:rgba(244,236,223,.5);margin-top:4px}
-.sign{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px}
+.sign{display:flex;justify-content:center;margin-top:18px}
 .sign p{font-family:var(--serif);font-style:italic;font-size:26px;line-height:1}
 .sign p span{color:var(--orange)}
 .cta{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;border-radius:999px;padding:11px 16px 11px 14px;
   font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;box-shadow:0 6px 16px rgba(255,69,0,.35)}
-.cta svg{width:14px;height:14px}
+.cta svg{width:15px;height:15px;transform:rotate(-90deg)}
+.seam{position:relative;height:0;z-index:6;display:flex;justify-content:center;transition:opacity .25s,transform .25s}
+.seam .cta{position:absolute;top:0;transform:translateY(-50%);white-space:nowrap;animation:ring 2.2s ease-out 2s infinite}
+.seam.gone{opacity:0;pointer-events:none}
+@keyframes ring{0%{box-shadow:0 6px 16px rgba(255,69,0,.35),0 0 0 0 rgba(255,69,0,.55)}70%,100%{box-shadow:0 6px 16px rgba(255,69,0,.35),0 0 0 14px rgba(255,69,0,0)}}
 .pull{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:22px;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:rgba(244,236,223,.5)}
 .pull i{display:inline-block;animation:nudge 1.6s ease-in-out infinite;font-style:normal}
 
@@ -203,6 +210,13 @@ h1 .dot{color:var(--orange)}
       <div class="stamp" aria-hidden="true"><b>REDEEMED</b><span>引換済</span></div>
     </section>
 
+    <div class="seam" id="seam">
+      <button class="cta" id="tearBtn" type="button" aria-label="Tear here to redeem">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>
+        Tear here to redeem
+      </button>
+    </div>
+
     <section class="stub" id="stub" aria-label="Ticket stub">
       <div class="lockup" aria-label="Cucina Itameshi, Celerina – St. Moritz">
         <img class="wordmark" src="wordmark.png" alt="">
@@ -218,15 +232,10 @@ h1 .dot{color:var(--orange)}
       </div>
       <div class="sign">
         <p>Love, Max <span>♥</span></p>
-        <button class="cta" id="tearBtn" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>
-          Tear
-        </button>
       </div>
     </section>
   </div>
 
-  <p class="pull" id="pull"><i>↓</i> pull the stub to tear</p>
 
   <div class="after" id="after">
     <button class="btn primary" id="reopen" type="button">
@@ -321,8 +330,8 @@ h1 .dot{color:var(--orange)}
   function tear(instant){
     if (torn) return; torn = true;
     store.set();
-    $('pull').style.display = 'none';
     jag();
+    $('seam').classList.add('gone');
     if (instant){
       stub.style.display = 'none';
       ticket.classList.add('torn','instant');
